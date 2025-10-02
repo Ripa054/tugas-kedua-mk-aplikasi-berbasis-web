@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Pemesanan Tiket Haji</title>
+</head>
+<body>
+  <h1>Formulir Pemesanan Tiket Pesawat Haji</h1>
+
+  <form action="proses_pemesanan.php" method="POST">
+    <label for="nama">Nama Lengkap:</label><br>
+    <input type="text" id="nama" name="nama" required><br><br>
+
+    <label for="nomor_paspor">Nomor Paspor:</label><br>
+    <input type="text" id="nomor_paspor" name="nomor_paspor" required><br><br>
+
+    <label for="tanggal_keberangkatan">Tanggal Keberangkatan:</label><br>
+    <input type="date" id="tanggal_keberangkatan" name="tanggal_keberangkatan" required><br><br>
+
+    <label for="bandara_asal">Bandara Asal:</label><br>
+    <select id="bandara_asal" name="bandara_asal" required>
+      <option value="">-- Pilih Bandara --</option>
+      <option value="CGK">Soekarno-Hatta (CGK)</option>
+      <option value="SUB">Juanda (SUB)</option>
+      <option value="UPG">Sultan Hasanuddin (UPG)</option>
+    </select><br><br>
+
+    <label for="kelas">Kelas Penerbangan:</label><br>
+    <input type="radio" id="ekonomi" name="kelas" value="Ekonomi" required>
+    <label for="ekonomi">Ekonomi</label><br>
+    <input type="radio" id="bisnis" name="kelas" value="Bisnis">
+    <label for="bisnis">Bisnis</label><br><br>
+
+    <label for="jumlah_penumpang">Jumlah Penumpang:</label><br>
+    <input type="number" id="jumlah_penumpang" name="jumlah_penumpang" min="1" max="10" required><br><br>
+
+    <label for="kontak">Nomor Kontak / WhatsApp:</label><br>
+    <input type="tel" id="kontak" name="kontak" required><br><br>
+
+    <input type="submit" value="Pesan Tiket">
+  </form>
+
+</body>
